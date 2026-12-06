@@ -43,6 +43,7 @@ Employees report a problem to a Telegram bot in one message — no forms. IT wor
 |---|---|---|
 | [**Dasturxon**](https://github.com/saparaliyevshaxzodbek-dot/dasturxon) | Restaurant ordering & delivery system: photo menu, delivery zones, live order tracking, kitchen board, role-based staff panel, sales dashboard | ASP.NET Core 10 · EF Core · SignalR · JWT · React · TypeScript |
 | [**Portfolio**](https://github.com/saparaliyevshaxzodbek-dot/portfolio) | Bilingual (EN/UZ) CV website with an admin panel to edit all content | ASP.NET Core 10 Web API · EF Core · SQLite · React · Tailwind |
+| [**IT Desk**](https://github.com/saparaliyevshaxzodbek-dot/it-desk) | IT department management prototype: employee requests, hardware inventory, network & IP tracking with conflict warnings, new-hire onboarding, how-to guides | ASP.NET Core 10 MVC · EF Core · SQLite · cookie auth with roles · xUnit |
 
 In the EPAM program I also built an online store (ASP.NET Core MVC), a layered Web API with AutoMapper, a three-tier To-Do List app with ASP.NET Core Identity and a Northwind order Web API with the Repository pattern. My earlier C# coursework from PDP Academy is in the module repositories below.
 
